@@ -17,7 +17,7 @@ from core.explainer_chain import (
     generate_explanation,
 )
 from core.explanation_adapter import adapt_sections, find_jargon
-from core.llm import MODEL_NAME
+from core.llm import last_model
 from core.rate_limit import limiter
 from core.risk_profile import RiskProfileContext
 from core.supabase_client import get_request_client
@@ -53,13 +53,13 @@ def _load_cached(client, ticker: str, quarter: str) -> dict | None:
     return result.data[0] if result.data else None
 
 
-def _store_cache(client, ticker: str, quarter: str, explanation: Explanation) -> None:
+def _store_cache(client, ticker: str, quarter: str, explanation: Explanation, model: str) -> None:
     payload = {
         "ticker": ticker,
         "quarter": quarter,
         "sections": explanation.sections.model_dump(),
         "citations": [c.model_dump() for c in explanation.citations],
-        "model": MODEL_NAME,
+        "model": model,
         "prompt_version": PROMPT_VERSION,
     }
     client.table("cached_explanations").upsert(payload, on_conflict="ticker,quarter").execute()
@@ -166,7 +166,10 @@ async def explain(
     try:
         # generate_explanation is blocking (embedding, Pinecone, Groq + retries);
         # off the event loop so one cache miss doesn't stall every other request.
-        explanation = await asyncio.to_thread(generate_explanation, ticker, quarter, ticker_info.company_name)
+        # last_model is read inside the worker thread: to_thread runs in a copied context.
+        explanation, model = await asyncio.to_thread(
+            lambda: (generate_explanation(ticker, quarter, ticker_info.company_name), last_model.get())
+        )
     except NoTranscriptDataError as exc:
         latency_ms = int((time.monotonic() - start) * 1000)
         _log_request(client, user, ticker, status.HTTP_404_NOT_FOUND, latency_ms)
@@ -186,7 +189,7 @@ async def explain(
     logger.info("Generated explanation for %s %s in %dms", ticker, quarter, latency_ms)
 
     try:
-        _store_cache(client, ticker, quarter, explanation)
+        _store_cache(client, ticker, quarter, explanation, model)
     except Exception:
         logger.exception("Failed to cache explanation for %s %s", ticker, quarter)
 

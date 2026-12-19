@@ -7,7 +7,7 @@ from fastapi import APIRouter, Depends, HTTPException, Request, Response, status
 
 from api.schemas import StrategyOverviewResponse
 from core.auth import AuthContext, get_current_user_required
-from core.llm import MODEL_NAME
+from core.llm import last_model
 from core.rate_limit import limiter
 from core.strategy_overview import StrategyOverview, generate_strategy_overview
 from core.supabase_client import get_request_client
@@ -42,12 +42,14 @@ def _load_cached(client, risk_profile: str, investing_experience: str) -> dict |
     return result.data[0] if result.data else None
 
 
-def _store_cache(client, risk_profile: str, investing_experience: str, overview: StrategyOverview) -> None:
+def _store_cache(
+    client, risk_profile: str, investing_experience: str, overview: StrategyOverview, model: str
+) -> None:
     payload = {
         "risk_profile": risk_profile,
         "investing_experience": investing_experience,
         "sections": overview.sections.model_dump(),
-        "model": MODEL_NAME,
+        "model": model,
     }
     client.table("cached_strategy_overviews").upsert(
         payload, on_conflict="risk_profile,investing_experience"
@@ -82,7 +84,10 @@ async def get_strategy_overview(
         )
 
     try:
-        overview = await asyncio.to_thread(generate_strategy_overview, risk_profile, investing_experience)
+        # last_model is read inside the worker thread: to_thread runs in a copied context.
+        overview, model = await asyncio.to_thread(
+            lambda: (generate_strategy_overview(risk_profile, investing_experience), last_model.get())
+        )
     except Exception as exc:
         logger.exception(
             "Failed to generate strategy overview for %s/%s", risk_profile, investing_experience
@@ -92,7 +97,7 @@ async def get_strategy_overview(
         ) from exc
 
     try:
-        _store_cache(client, risk_profile, investing_experience, overview)
+        _store_cache(client, risk_profile, investing_experience, overview, model)
     except Exception:
         logger.exception("Failed to cache strategy overview for %s/%s", risk_profile, investing_experience)
 

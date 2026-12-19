@@ -90,7 +90,7 @@ This reader's profile:
 
 @groq_retry
 def _invoke_structured(prompt: str) -> StrategyOverview:
-    return invoke_structured(StrategyOverview, prompt)
+    return invoke_structured(StrategyOverview, prompt, "strategy")
 
 
 def generate_strategy_overview(

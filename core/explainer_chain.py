@@ -187,7 +187,7 @@ def retrieve_context(ticker: str, quarter: str) -> tuple[list[Document], list[Do
 
 @groq_retry
 def _invoke_structured(prompt: str) -> _LLMExplanation:
-    return invoke_structured(_LLMExplanation, prompt)
+    return invoke_structured(_LLMExplanation, prompt, "explain")
 
 
 def generate_explanation(ticker: str, quarter: str, company_name: str) -> Explanation:
