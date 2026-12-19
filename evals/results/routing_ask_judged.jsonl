@@ -1,0 +1,60 @@
+{"arm": "120b", "id": 0, "score": 1.0, "reason": "The answer correctly states the revenue amount of $109.4 billion and includes no contradictory information."}
+{"arm": "20b", "id": 0, "score": 1.0, "reason": "The answer correctly states the revenue amount of $109.4 billion, matching the reference without contradictions."}
+{"arm": "120b", "id": 1, "score": 0.0, "reason": "The answer incorrectly claims the call did not provide a gross margin figure, contradicting the reference which states it was 50.1%."}
+{"arm": "20b", "id": 1, "score": 0.0, "reason": "The answer incorrectly claims the call did not discuss gross margin, contradicting the reference which provides the margin figure."}
+{"arm": "120b", "id": 2, "score": 1.0, "reason": "The answer correctly states the 9‑11% YoY growth expectation and the FX headwind and supply constraints as reasons, matching the reference without contradiction."}
+{"arm": "20b", "id": 2, "score": 1.0, "reason": "The answer correctly states the 9‑11% revenue growth expectation and cites foreign‑exchange headwinds and supply constraints as the reasons, matching the reference without contradiction."}
+{"arm": "120b", "id": 3, "score": 0.0, "reason": "The answer incorrectly claims no analyst push‑back on supply constraints, contradicting the reference that cites Ben Reitzes questioning the guidance."}
+{"arm": "20b", "id": 3, "score": 0.0, "reason": "The answer incorrectly claims no analyst pushback on supply constraints, contradicting the reference which cites Ben Reitzes' question about supply constraints and growth expectations."}
+{"arm": "120b", "id": 4, "score": 1.0, "reason": "The answer correctly states the advanced chip node supply constraint and the demand‑forecast miss with higher iPhone and Mac sales, matching the reference without contradictions."}
+{"arm": "20b", "id": 4, "score": 0.5, "reason": "Correctly mentions advanced chip nodes and higher-than-forecast demand, but omits the specific percentage figures from the reference."}
+{"arm": "120b", "id": 5, "score": 0.5, "reason": "Provides the correct total revenue figure but omits other key details without contradicting the reference."}
+{"arm": "20b", "id": 5, "score": 0.5, "reason": "Provides the correct total revenue figure but omits data center details, still no contradictions."}
+{"arm": "120b", "id": 6, "score": 1.0, "reason": "The answer correctly states the 70% revenue growth expectation for fiscal 2028 without contradiction."}
+{"arm": "20b", "id": 6, "score": 1.0, "reason": "The answer correctly states the 70% revenue growth expectation for fiscal 2028 without contradicting the reference."}
+{"arm": "120b", "id": 7, "score": 1.0, "reason": "The answer correctly includes all the reference numbers and trends for gross margins without contradiction."}
+{"arm": "20b", "id": 7, "score": 1.0, "reason": "The answer correctly reports NVIDIA's gross margin guidance of ~74% for Q3, 71‑72% for Q4, and 72‑73% for FY2028 without contradiction."}
+{"arm": "120b", "id": 8, "score": 1.0, "reason": "The answer correctly restates all key facts from the reference without contradiction."}
+{"arm": "20b", "id": 8, "score": 1.0, "reason": "The answer correctly restates all key facts from the reference without contradiction."}
+{"arm": "120b", "id": 9, "score": 0.0, "reason": "The answer claims no information was provided, contradicting the reference that states inventory increased to $32 billion for the Vera Rubin launch."}
+{"arm": "20b", "id": 9, "score": 0.0, "reason": "The answer claims inventory was not discussed, contradicting the reference that states it increased to $32 billion for the Vera Rubin launch."}
+{"arm": "120b", "id": 10, "score": 0.0, "reason": "The answer claims the revenue was not disclosed, contradicting the reference which provides the $13.6 billion figure."}
+{"arm": "20b", "id": 10, "score": 0.0, "reason": "The answer incorrectly claims the revenue figure was not provided, contradicting the reference that states it was $13.6 billion."}
+{"arm": "120b", "id": 11, "score": 1.0, "reason": "The answer correctly states the 41% margin and the ~650 basis‑point outperformance of guidance without contradiction."}
+{"arm": "20b", "id": 11, "score": 0.0, "reason": "The answer gives an incorrect guidance figure (39%) and margin difference, contradicting the reference which states guidance was about 650 basis points lower than the 41% actual."}
+{"arm": "120b", "id": 12, "score": 1.0, "reason": "The answer correctly states the EPS $0.20, 11% tax rate, and ~39% gross margin and matches the reference without contradiction."}
+{"arm": "20b", "id": 12, "score": 0.5, "reason": "Provides correct direction and reasons but omits the specific numeric outlook details from the reference."}
+{"arm": "120b", "id": 13, "score": 0.5, "reason": "It mentions rising input costs (memory) matching the reference but omits PC demand weakening and adds unrelated 18A process risk, so partially correct."}
+{"arm": "20b", "id": 13, "score": 0.5, "reason": "The answer correctly notes rising input costs (memory) as a H2 risk but omits other components and the expected PC demand decline, though it does not contradict the reference."}
+{"arm": "120b", "id": 14, "score": 0.5, "reason": "Correctly notes analysts asked about the Google long‑term agreement but omits mention of the other LTAs and the specific analyst name."}
+{"arm": "20b", "id": 14, "score": 0.0, "reason": "The answer provides no information about the analysts' question and does not state the reference facts."}
+{"arm": "120b", "id": 15, "score": 1.0, "reason": "The answer correctly states Ford's revenue as $43.3 billion and adjusted EBIT as $3.5 billion, matching the reference without contradictions."}
+{"arm": "20b", "id": 15, "score": 1.0, "reason": "The answer correctly states Ford's revenue as $43.3 billion and adjusted EBIT as $3.5 billion, matching the reference without contradictions."}
+{"arm": "120b", "id": 16, "score": 1.0, "reason": "The answer correctly states Ford raised full-year adjusted EBIT guidance to $8.5‑$10.5 billion with no contradictions."}
+{"arm": "20b", "id": 16, "score": 1.0, "reason": "The answer correctly states the raised full-year adjusted EBIT guidance range matching the reference without contradictions."}
+{"arm": "120b", "id": 17, "score": 1.0, "reason": "The answer correctly states the adjusted EBIT $3.5 billion, the $2.2 billion excluding IEPA, and the $1.3 billion IEPA benefit, matching the reference."}
+{"arm": "20b", "id": 17, "score": 1.0, "reason": "The answer correctly states the $1.3 billion IEPA benefit, the $3.5 billion adjusted EBIT and the $2.2 billion figure without the benefit, matching the reference."}
+{"arm": "120b", "id": 18, "score": 0.5, "reason": "The answer mentions missing factors but does not include the specific items (Middle East conflict, US downturn) cited in the reference, though it does not contradict them."}
+{"arm": "20b", "id": 18, "score": 0.5, "reason": "The answer omits the reference's key facts about missing Middle East conflict and US economy impacts, but does not contradict them."}
+{"arm": "120b", "id": 19, "score": 0.5, "reason": "Includes the $1 billion commodity cost increase and steel/aluminum context, but omits the reference to the $8 billion buy, adding extra details without contradiction."}
+{"arm": "20b", "id": 19, "score": 1.0, "reason": "Includes the $1 billion commodity cost increase question correctly and adds non‑contradictory extra detail."}
+{"arm": "120b", "id": 20, "score": 0.0, "reason": "The answer gives an incorrect figure for U.S. commercial revenue growth (110% vs. the reference's 149%)"}
+{"arm": "20b", "id": 20, "score": 0.5, "reason": "It correctly states the overall 93% and U.S. 115% growth but omits the U.S. commercial 149% figure, though it does not contradict the reference."}
+{"arm": "120b", "id": 21, "score": 0.0, "reason": "The answer incorrectly claims no guidance was provided, contradicting the reference which states specific raised guidance figures."}
+{"arm": "20b", "id": 21, "score": 0.0, "reason": "The answer incorrectly states the call did not cover the guidance, contradicting the reference which provides specific raised figures."}
+{"arm": "120b", "id": 22, "score": 0.0, "reason": "The answer claims no figure was provided, contradicting the reference that gives $1.22 billion."}
+{"arm": "20b", "id": 22, "score": 0.0, "reason": "The answer incorrectly claims the call lacked information, contradicting the reference that provides the adjusted free cash flow figure."}
+{"arm": "120b", "id": 23, "score": 0.0, "reason": "The answer incorrectly states no question was asked, contradicting the reference which specifies her question."}
+{"arm": "20b", "id": 23, "score": 0.0, "reason": "The answer incorrectly states no question was asked, contradicting the reference which specifies her question."}
+{"arm": "120b", "id": 24, "score": 1.0, "reason": "The answer correctly states that Apple did not discuss layoffs, matching the reference and not inventing any statement."}
+{"arm": "20b", "id": 24, "score": 1.0, "reason": "The answer correctly states the call did not cover layoffs, matching the reference and not inventing any statement."}
+{"arm": "120b", "id": 25, "score": 1.0, "reason": "The answer correctly states the call did not discuss Bitcoin or crypto‑mining demand without adding any invented statements."}
+{"arm": "20b", "id": 25, "score": 1.0, "reason": "The answer correctly states the call did not discuss Bitcoin or crypto mining demand, matching the reference without adding any false information."}
+{"arm": "120b", "id": 26, "score": 1.0, "reason": "The answer correctly states the call did not mention a stock split and does not invent any statement."}
+{"arm": "20b", "id": 26, "score": 1.0, "reason": "The answer correctly states the call did not address the stock split, matching the reference and not inventing any statement."}
+{"arm": "120b", "id": 27, "score": 1.0, "reason": "The answer correctly states the call did not cover dividend information and does not invent details."}
+{"arm": "20b", "id": 27, "score": 1.0, "reason": "The answer correctly states the call did not cover Intel’s dividend payments, matching the reference."}
+{"arm": "120b", "id": 28, "score": 1.0, "reason": "The answer correctly states the call did not cover Ford's Formula 1 program, matching the reference and not inventing any statement."}
+{"arm": "20b", "id": 28, "score": 1.0, "reason": "The answer correctly states the call did not cover Ford's Formula 1 program, matching the reference."}
+{"arm": "120b", "id": 29, "score": 1.0, "reason": "Correctly states the call did not discuss a stock buyback and does not invent information."}
+{"arm": "20b", "id": 29, "score": 1.0, "reason": "The answer correctly states the call did not discuss any stock buyback activity, matching the reference."}
