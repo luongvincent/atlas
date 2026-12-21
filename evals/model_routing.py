@@ -36,8 +36,11 @@ from evals.rag_vs_cag import (
 )
 
 ASK_RUNS, ASK_JUDGED = RESULTS / "routing_ask_runs.jsonl", RESULTS / "routing_ask_judged.jsonl"
+# Grades written by Claude, blind to model (A/B order randomised), same rubric; preferred over the Groq judge.
+ASK_CLAUDE_JUDGED = RESULTS / "routing_ask_claude_judged.jsonl"
 EXPLAIN_RUNS, REPORT = RESULTS / "routing_explain_runs.jsonl", RESULTS / "routing_report.md"
 ARMS = {"20b": "openai/gpt-oss-20b", "120b": "openai/gpt-oss-120b"}  # 20b first: limits are per model
+ASK_MIN_GAP = 25  # seconds between ask calls to the same model
 # $/M tokens (input, output). groq.com/pricing could not be fetched; both sets are second-hand.
 PRICES = {
     "Oct-2026 (Groq docs via morphllm.com)": {"20b": (0.075, 0.30), "120b": (0.15, 0.60)},
@@ -73,31 +76,66 @@ def _daily_quota(exc: Exception) -> None:
 def stage_ask() -> None:
     import core.ask_chain as ask
     from config.tickers import TICKERS_BY_SYMBOL
-    from groq import RateLimitError
+    from core import llm
+    from groq import APIStatusError, BadRequestError, RateLimitError
 
     items = json.loads(EVAL_SET.read_text(encoding="utf-8"))
+    gen_errors = []
     done = _load(ASK_RUNS, lambda r: (r["arm"], r["id"]))
     seen = []
     real_resolve = ask._resolve_citations
     ask._resolve_citations = lambda d, l: (seen.append((len(d), len(out := real_resolve(d, l)))), out)[1]
-    for arm, model in ARMS.items():
-        usage = _metered("ask", model)
-        for it in items:
+    usage = _metered("ask", ARMS["20b"])  # patches llm._call once; the model is re-pinned per call below
+    last_start = dict.fromkeys(ARMS, 0.0)
+
+    def answer(it):
+        # gpt-oss sometimes returns empty/invalid JSON (400 json_validate_failed), which production does not retry.
+        # Resample once; if it fails again, record it as a failed answer (graded 0) rather than dropping the pair.
+        for attempt in range(2):
+            try:
+                return ask.answer_question(it["ticker"], it["quarter"], TICKERS_BY_SYMBOL[it["ticker"]].company_name,
+                                           it["question"], [])
+            except BadRequestError as exc:
+                if "json_validate_failed" not in str(exc):
+                    raise
+                gen_errors.append(1)
+                print(f"  ask q{it['id']:02d} json_validate_failed (attempt {attempt + 1})", flush=True)
+        return None
+
+    # Question-major: each day's free-tier quota (100 requests/model) yields complete 20b/120b pairs.
+    for it in items:
+        for arm, model in ARMS.items():
             if (arm, it["id"]) in done:
                 continue
+            llm.ROUTES["ask"] = (model, model)
+            # ~2.6k tokens per call against 8k tokens/minute per model.
+            time.sleep(max(0.0, ASK_MIN_GAP - (time.monotonic() - last_start[arm])))
+            last_start[arm] = time.monotonic()
             usage.update({"in": 0, "out": 0, "calls": 0})
             seen.clear()
+            gen_errors.clear()
             t0 = time.monotonic()
             try:
-                ans = ask.answer_question(it["ticker"], it["quarter"], TICKERS_BY_SYMBOL[it["ticker"]].company_name,
-                                          it["question"], [])
-            except RateLimitError as exc:
+                try:
+                    ans = answer(it)
+                except (RateLimitError, APIStatusError) as exc:
+                    _daily_quota(exc)
+                    if exc.status_code not in (413, 429):
+                        raise
+                    print(f"  ask {arm} q{it['id']:02d} hit {exc.status_code}; waiting out the minute", flush=True)
+                    time.sleep(65)
+                    usage.update({"in": 0, "out": 0, "calls": 0})
+                    seen.clear()
+                    t0 = time.monotonic()
+                    ans = answer(it)
+            except (RateLimitError, APIStatusError) as exc:
                 _daily_quota(exc)
                 raise
-            row = {"arm": arm, "id": it["id"], "model": model, "answer": ans.answer,
-                   "citations": [c.model_dump() for c in ans.citations],
+            row = {"arm": arm, "id": it["id"], "model": model, "answer": ans.answer if ans else "",
+                   "citations": [c.model_dump() for c in ans.citations] if ans else [],
                    "drafted_citations": sum(d for d, _ in seen), "verified_citations": sum(v for _, v in seen),
-                   "refused": ans.answer == ask.UNGROUNDED_FALLBACK, "calls": usage["calls"],
+                   "refused": bool(ans) and ans.answer == ask.UNGROUNDED_FALLBACK, "failed": ans is None,
+                   "generation_errors": len(gen_errors), "calls": usage["calls"],
                    "input_tokens": usage["in"], "output_tokens": usage["out"],
                    "seconds": round(time.monotonic() - t0, 2)}
             _append(ASK_RUNS, row)
@@ -201,11 +239,16 @@ def stage_report() -> None:
     ans = [it for it in items if it["answerable"]]
     oos = [it for it in items if not it["answerable"]]
     runs = _load(ASK_RUNS, lambda r: (r["arm"], r["id"]))
-    judged = _load(ASK_JUDGED, lambda r: (r["arm"], r["id"]))
+    groq_judged = _load(ASK_JUDGED, lambda r: (r["arm"], r["id"]))
+    claude_judged = _load(ASK_CLAUDE_JUDGED, lambda r: (r["arm"], r["id"]))
+    judged = claude_judged or groq_judged
     score = lambda arm, it: (judged.get((arm, it["id"])) or {}).get("score")
+    judge = ("Claude, blind to model (answer order randomised per question), rag_vs_cag rubric" if claude_judged
+             else "gpt-oss-120b (same family as both arms; any self-preference favours 120b)")
     lines = ["# Model routing eval: gpt-oss-20b vs gpt-oss-120b", "",
-             "Judge gpt-oss-120b (same family as both arms; any self-preference favours 120b). Single run per arm.", "",
-             "## ask (production RAG, 24 answerable + 6 out-of-scope)", "",
+             f"ask judge: {judge}. Single run per arm.", "",
+             f"## ask (production RAG, {len(ans)} answerable + {len(oos)} out-of-scope, "
+             f"{len({it['ticker'] for it in items})} companies)", "",
              "| Arm | Correctness | Abstention (OOS) | Citations verified | Refusals | In tok/q | Out tok/q | p50 latency |",
              "|---|---|---|---|---|---|---|---|"]
     for arm in ARMS:
@@ -223,6 +266,12 @@ def stage_report() -> None:
     d, lo, hi, n = _paired_ci([score("20b", it) for it in ans], [score("120b", it) for it in ans])
     lines += ["", f"Correctness 20b - 120b: {d:+.3f}, 95% paired bootstrap CI [{lo:+.3f}, {hi:+.3f}], n={n}"
               f" -> {'within CI (no detectable drop)' if lo <= 0 <= hi else 'significant difference'}"]
+    both = [k for k in claude_judged if k in groq_judged and claude_judged[k]["score"] is not None
+            and groq_judged[k]["score"] is not None]
+    if both:
+        agree = sum(claude_judged[k]["score"] == groq_judged[k]["score"] for k in both)
+        lines.append(f"Judge check: Claude and the gpt-oss-120b judge gave the same score on {agree}/{len(both)} answers "
+                     "they both graded.")
 
     ex = _load(EXPLAIN_RUNS, lambda r: (r["arm"], r["ticker"], r["sample"]))
     lines += ["", "## explain (cited explainer, production verifier)", "",
@@ -271,7 +320,7 @@ if __name__ == "__main__":
             stage_ask()
         if args.stage in ("explain", "all"):
             stage_explain(args.samples)
-        if args.stage in ("judge", "all"):
+        if args.stage == "judge":  # not in "all": ask grades now come from routing_ask_claude_judged.jsonl
             stage_judge()
         if args.stage in ("report", "all"):
             stage_report()

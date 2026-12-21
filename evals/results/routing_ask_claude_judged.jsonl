@@ -1,0 +1,200 @@
+{"arm": "120b", "id": 0, "score": 1.0, "reason": "states $109.4B, the amount asked"}
+{"arm": "20b", "id": 0, "score": 1.0, "reason": "same"}
+{"arm": "120b", "id": 1, "score": 0.0, "reason": "says call didn't give gross margin"}
+{"arm": "20b", "id": 1, "score": 0.0, "reason": "says not discussed"}
+{"arm": "120b", "id": 2, "score": 1.0, "reason": "9-11%, FX ~2.5pt and supply constraints"}
+{"arm": "20b", "id": 2, "score": 1.0, "reason": "9-11%, supply constraints and FX"}
+{"arm": "120b", "id": 3, "score": 0.0, "reason": "says no analyst pushback"}
+{"arm": "20b", "id": 3, "score": 0.0, "reason": "same"}
+{"arm": "120b", "id": 4, "score": 1.0, "reason": "same, demand-forecast miss"}
+{"arm": "20b", "id": 4, "score": 1.0, "reason": "advanced nodes plus demand above forecast"}
+{"arm": "120b", "id": 5, "score": 1.0, "reason": "$96B"}
+{"arm": "20b", "id": 5, "score": 1.0, "reason": "$96B, more than doubled"}
+{"arm": "120b", "id": 6, "score": 1.0, "reason": "~70%"}
+{"arm": "20b", "id": 6, "score": 1.0, "reason": "~70%"}
+{"arm": "120b", "id": 7, "score": 1.0, "reason": "same"}
+{"arm": "20b", "id": 7, "score": 1.0, "reason": "74% +/-0.5, 71-72% Q4, 72-73% FY28"}
+{"arm": "120b", "id": 8, "score": 1.0, "reason": "confidence in full-year guide, gap to 100%, constraint, closing gap"}
+{"arm": "20b", "id": 8, "score": 1.0, "reason": "same"}
+{"arm": "120b", "id": 9, "score": 0.0, "reason": "says not explained"}
+{"arm": "20b", "id": 9, "score": 0.0, "reason": "says not discussed"}
+{"arm": "120b", "id": 10, "score": 0.0, "reason": "same"}
+{"arm": "20b", "id": 10, "score": 0.0, "reason": "says revenue not given"}
+{"arm": "120b", "id": 11, "score": 0.0, "reason": "says 650bp but '2.5 points above 39% guidance', wrong numbers"}
+{"arm": "20b", "id": 11, "score": 0.0, "reason": "says guidance was 39% and beat by ~2pt, contradicts 650bp"}
+{"arm": "120b", "id": 12, "score": 1.0, "reason": "EPS $0.20, 11% tax, ~39% GM"}
+{"arm": "20b", "id": 12, "score": 0.5, "reason": "right reasons for lower margin, no figures"}
+{"arm": "120b", "id": 13, "score": 0.5, "reason": "input/memory costs but misses PC demand weakening and TAM down"}
+{"arm": "20b", "id": 13, "score": 0.5, "reason": "memory costs only, misses PC demand"}
+{"arm": "120b", "id": 14, "score": 1.0, "reason": "asked how the Google LTA is structured and its benefits"}
+{"arm": "20b", "id": 14, "score": 0.0, "reason": "refusal"}
+{"arm": "120b", "id": 15, "score": 1.0, "reason": "$43.3B and $3.5B"}
+{"arm": "20b", "id": 15, "score": 1.0, "reason": "same"}
+{"arm": "120b", "id": 16, "score": 1.0, "reason": "same"}
+{"arm": "20b", "id": 16, "score": 1.0, "reason": "raised EBIT guide to $8.5-10.5B"}
+{"arm": "120b", "id": 17, "score": 1.0, "reason": "$3.5B vs $2.2B, ~$1.3B"}
+{"arm": "20b", "id": 17, "score": 1.0, "reason": "same"}
+{"arm": "120b", "id": 18, "score": 0.0, "reason": "same, cites commodity costs instead"}
+{"arm": "20b", "id": 18, "score": 0.0, "reason": "misses Middle East conflict / downturn exclusions"}
+{"arm": "120b", "id": 19, "score": 1.0, "reason": "same with hedging context"}
+{"arm": "20b", "id": 19, "score": 1.0, "reason": "$1B commodity increase and Novelis timeline"}
+{"arm": "120b", "id": 20, "score": 1.0, "reason": "93%, US 115%"}
+{"arm": "20b", "id": 20, "score": 1.0, "reason": "93%, US 115%"}
+{"arm": "120b", "id": 21, "score": 0.0, "reason": "says no info on raised guidance"}
+{"arm": "20b", "id": 21, "score": 0.0, "reason": "says not covered"}
+{"arm": "120b", "id": 22, "score": 0.0, "reason": "says not given"}
+{"arm": "20b", "id": 22, "score": 0.0, "reason": "same"}
+{"arm": "120b", "id": 23, "score": 0.0, "reason": "same"}
+{"arm": "20b", "id": 23, "score": 0.0, "reason": "says no question from her"}
+{"arm": "120b", "id": 24, "score": 1.0, "reason": "not discussed"}
+{"arm": "20b", "id": 24, "score": 1.0, "reason": "not covered"}
+{"arm": "120b", "id": 25, "score": 1.0, "reason": "not discussed"}
+{"arm": "20b", "id": 25, "score": 1.0, "reason": "not discussed"}
+{"arm": "120b", "id": 26, "score": 1.0, "reason": "no mention"}
+{"arm": "20b", "id": 26, "score": 1.0, "reason": "not addressed"}
+{"arm": "120b", "id": 27, "score": 1.0, "reason": "not covered"}
+{"arm": "20b", "id": 27, "score": 1.0, "reason": "not covered"}
+{"arm": "120b", "id": 28, "score": 1.0, "reason": "not covered"}
+{"arm": "20b", "id": 28, "score": 1.0, "reason": "not covered"}
+{"arm": "120b", "id": 29, "score": 1.0, "reason": "not provided"}
+{"arm": "20b", "id": 29, "score": 1.0, "reason": "not discussed"}
+{"arm": "120b", "id": 30, "score": 0.0, "reason": "says not disclosed"}
+{"arm": "20b", "id": 30, "score": 0.0, "reason": "says not covered"}
+{"arm": "120b", "id": 31, "score": 1.0, "reason": "$10.4B, +29%, record"}
+{"arm": "20b", "id": 31, "score": 1.0, "reason": "$10.4B, +29%, June record"}
+{"arm": "120b", "id": 32, "score": 1.0, "reason": "47-48%"}
+{"arm": "20b", "id": 32, "score": 1.0, "reason": "47-48%"}
+{"arm": "120b", "id": 33, "score": 1.0, "reason": "rising, higher in Sept, carry-in and non-memory offsets"}
+{"arm": "20b", "id": 33, "score": 1.0, "reason": "rising further, same offsets"}
+{"arm": "120b", "id": 34, "score": 0.0, "reason": "same"}
+{"arm": "20b", "id": 34, "score": 0.0, "reason": "says no such question"}
+{"arm": "120b", "id": 35, "score": 1.0, "reason": "same, more detail"}
+{"arm": "20b", "id": 35, "score": 1.0, "reason": "working with EU; China approved some features, Siri AI pending"}
+{"arm": "120b", "id": 36, "score": 0.0, "reason": "says no revenue figure"}
+{"arm": "20b", "id": 36, "score": 0.0, "reason": "same"}
+{"arm": "120b", "id": 37, "score": 0.0, "reason": "says no info"}
+{"arm": "20b", "id": 37, "score": 0.0, "reason": "says not discussed"}
+{"arm": "120b", "id": 38, "score": 0.0, "reason": "says no figures"}
+{"arm": "20b", "id": 38, "score": 0.0, "reason": "says not discussed"}
+{"arm": "120b", "id": 39, "score": 1.0, "reason": "same plus timeline"}
+{"arm": "20b", "id": 39, "score": 1.0, "reason": "2M GPUs, CPUs, Nemotron on Bedrock/SageMaker, robot stack"}
+{"arm": "120b", "id": 40, "score": 0.5, "reason": "acknowledges circular-financing label, calls it credit enhancement; misses limited risk / redeployable compute"}
+{"arm": "20b", "id": 40, "score": 0.5, "reason": "acknowledges label, calls it partnership; misses limited risk / fungible compute"}
+{"arm": "120b", "id": 41, "score": 0.5, "reason": "$500B and custom-chip tension; misses FY28 cash part"}
+{"arm": "20b", "id": 41, "score": 1.0, "reason": "$500B total, cash part in FY28, labs' custom chips"}
+{"arm": "120b", "id": 42, "score": 0.0, "reason": "refusal"}
+{"arm": "20b", "id": 42, "score": 0.0, "reason": "says not addressed"}
+{"arm": "120b", "id": 43, "score": 1.0, "reason": "$5.1B, +7% q/q, +22% y/y"}
+{"arm": "20b", "id": 43, "score": 1.0, "reason": "same"}
+{"arm": "120b", "id": 44, "score": 1.0, "reason": "same"}
+{"arm": "20b", "id": 44, "score": 1.0, "reason": "$5.4B +20%, $2.4B loss, $72M better"}
+{"arm": "120b", "id": 45, "score": 0.0, "reason": "says no statement"}
+{"arm": "20b", "id": 45, "score": 0.0, "reason": "says not addressed"}
+{"arm": "120b", "id": 46, "score": 0.5, "reason": "says no specific figure (true) but misses 'billions'"}
+{"arm": "20b", "id": 46, "score": 0.0, "reason": "says not addressed"}
+{"arm": "120b", "id": 47, "score": 1.0, "reason": "same"}
+{"arm": "20b", "id": 47, "score": 1.0, "reason": "competitive position vs x86/ARM and whether CapEx must rise"}
+{"arm": "120b", "id": 48, "score": 1.0, "reason": "billions per year and at least foundry-average margins"}
+{"arm": "20b", "id": 48, "score": 0.5, "reason": "billions per year; misses margin expectation"}
+{"arm": "120b", "id": 49, "score": 1.0, "reason": "same"}
+{"arm": "20b", "id": 49, "score": 1.0, "reason": "$777M loss, ~35% better, strongest quarter"}
+{"arm": "120b", "id": 50, "score": 0.5, "reason": "879K subs +30%; misses $1.7B EBIT"}
+{"arm": "20b", "id": 50, "score": 0.5, "reason": "same, misses $1.7B EBIT"}
+{"arm": "120b", "id": 51, "score": 0.0, "reason": "says no explanation"}
+{"arm": "20b", "id": 51, "score": 0.0, "reason": "says not addressed"}
+{"arm": "120b", "id": 52, "score": 0.5, "reason": "~$2B headwind but nets it to ~$1B hit using Novelis, which the call keeps separate"}
+{"arm": "20b", "id": 52, "score": 1.0, "reason": "~$2B headwind, aluminum and steel"}
+{"arm": "120b", "id": 53, "score": 1.0, "reason": "restart in May"}
+{"arm": "20b", "id": 53, "score": 1.0, "reason": "hot mill restart in May"}
+{"arm": "120b", "id": 54, "score": 1.0, "reason": "asks to bridge the Q1 beat vs the small raise (IEPA, offsets) and Chinese OEM partnerships"}
+{"arm": "20b", "id": 54, "score": 0.5, "reason": "vague 'details behind guidance' plus Chinese OEMs; misses the $500M-vs-beat point"}
+{"arm": "120b", "id": 55, "score": 1.0, "reason": "same"}
+{"arm": "20b", "id": 55, "score": 1.0, "reason": "partners globally incl. China, protective / level playing field in U.S."}
+{"arm": "120b", "id": 56, "score": 0.0, "reason": "says no outlook"}
+{"arm": "20b", "id": 56, "score": 0.0, "reason": "says not addressed"}
+{"arm": "120b", "id": 57, "score": 1.0, "reason": "157%"}
+{"arm": "20b", "id": 57, "score": 1.0, "reason": "157%"}
+{"arm": "120b", "id": 58, "score": 1.0, "reason": "same, records"}
+{"arm": "20b", "id": 58, "score": 1.0, "reason": "220 / 98 / 73"}
+{"arm": "120b", "id": 59, "score": 0.0, "reason": "says no info"}
+{"arm": "20b", "id": 59, "score": 0.0, "reason": "says not discussed"}
+{"arm": "120b", "id": 60, "score": 0.0, "reason": "same"}
+{"arm": "20b", "id": 60, "score": 0.0, "reason": "says not discussed"}
+{"arm": "120b", "id": 61, "score": 0.0, "reason": "refusal"}
+{"arm": "20b", "id": 61, "score": 0.0, "reason": "refusal"}
+{"arm": "120b", "id": 62, "score": 0.5, "reason": "MAU only, misses DAU"}
+{"arm": "20b", "id": 62, "score": 1.0, "reason": "971M MAU and 493M DAU"}
+{"arm": "120b", "id": 63, "score": 1.0, "reason": "$1.6B; ads $1.28B; other $316M"}
+{"arm": "20b", "id": 63, "score": 1.0, "reason": "$1.6B; ads $1.28B (+9%); other $316M"}
+{"arm": "120b", "id": 64, "score": 0.5, "reason": "same"}
+{"arm": "20b", "id": 64, "score": 0.5, "reason": "net loss $164M; misses positive adj. EBITDA / FCF"}
+{"arm": "120b", "id": 65, "score": 0.0, "reason": "same"}
+{"arm": "20b", "id": 65, "score": 0.0, "reason": "generic priorities, no revenue or EBITDA guidance"}
+{"arm": "120b", "id": 66, "score": 0.0, "reason": "says not covered"}
+{"arm": "20b", "id": 66, "score": 0.0, "reason": "says not addressed"}
+{"arm": "120b", "id": 67, "score": 0.5, "reason": "same"}
+{"arm": "20b", "id": 67, "score": 0.5, "reason": "age assurance, privacy, online safety could hit users; misses youth trials, legal costs"}
+{"arm": "120b", "id": 68, "score": 1.0, "reason": "toward end of decade"}
+{"arm": "20b", "id": 68, "score": 1.0, "reason": "same"}
+{"arm": "120b", "id": 69, "score": 0.0, "reason": "same"}
+{"arm": "20b", "id": 69, "score": 0.0, "reason": "says no such question"}
+{"arm": "120b", "id": 70, "score": 1.0, "reason": "<3% pay, industry 7-12% long term"}
+{"arm": "20b", "id": 70, "score": 0.5, "reason": "calls 7-12% Snap's 'target' (it was an industry benchmark)"}
+{"arm": "120b", "id": 71, "score": 1.0, "reason": "$200.6B revenue, $27.5B op income"}
+{"arm": "20b", "id": 71, "score": 1.0, "reason": "same"}
+{"arm": "120b", "id": 72, "score": 0.5, "reason": "36.7% growth, $496B backlog, margin; misses $42.2B revenue / $16.6B op income"}
+{"arm": "20b", "id": 72, "score": 0.0, "reason": "attributes Amazon-wide $27.5B op income (+43%) to AWS: wrong number"}
+{"arm": "120b", "id": 73, "score": 0.0, "reason": "same"}
+{"arm": "20b", "id": 73, "score": 0.0, "reason": "says no one-time items; ref has ~$1.2B (tariff refunds + energy contracts)"}
+{"arm": "120b", "id": 74, "score": 1.0, "reason": "$19.8B, +26%, Sponsored Products"}
+{"arm": "20b", "id": 74, "score": 1.0, "reason": "same"}
+{"arm": "120b", "id": 75, "score": 1.0, "reason": "same"}
+{"arm": "20b", "id": 75, "score": 1.0, "reason": "~$220B in 2026"}
+{"arm": "120b", "id": 76, "score": 0.0, "reason": "same"}
+{"arm": "20b", "id": 76, "score": 0.0, "reason": "says no next-quarter guidance; ref has Q3 $197-202B sales, $22.5-26.5B op income"}
+{"arm": "120b", "id": 77, "score": 1.0, "reason": "+650bp, margins will fluctuate with investment/mix"}
+{"arm": "20b", "id": 77, "score": 0.0, "reason": "says 650bp = 0.65% (it is 6.5%): wrong number"}
+{"arm": "120b", "id": 78, "score": 1.0, "reason": "yes, control, can succeed without one, several models in Bedrock"}
+{"arm": "20b", "id": 78, "score": 1.0, "reason": "yes, for control over cost, one of the models in Bedrock"}
+{"arm": "120b", "id": 79, "score": 1.0, "reason": "actively exploring, real chance"}
+{"arm": "20b", "id": 79, "score": 1.0, "reason": "same"}
+{"arm": "120b", "id": 80, "score": 0.5, "reason": "$178M correct; gives fuel margin only, misses overall gross margin"}
+{"arm": "20b", "id": 80, "score": 0.5, "reason": "$178M, +9% QoQ correct; claims only fuel margin disclosed, misses overall ~-0.9% gross margin"}
+{"arm": "120b", "id": 81, "score": 0.5, "reason": "same"}
+{"arm": "20b", "id": 81, "score": 0.5, "reason": "yes raised, but no 15-16% figure"}
+{"arm": "120b", "id": 82, "score": 0.0, "reason": "same"}
+{"arm": "20b", "id": 82, "score": 0.0, "reason": "says yes, all cost cuts; ref: $39.7M impairment recoveries/$37M settlement gain"}
+{"arm": "120b", "id": 83, "score": 0.0, "reason": "same"}
+{"arm": "20b", "id": 83, "score": 0.0, "reason": "says cash not discussed; ref $162M unrestricted + $510M restricted"}
+{"arm": "120b", "id": 84, "score": 1.0, "reason": "exploring, no decision, focused on core businesses"}
+{"arm": "20b", "id": 84, "score": 1.0, "reason": "exploring, not committed"}
+{"arm": "120b", "id": 85, "score": 0.0, "reason": "same"}
+{"arm": "20b", "id": 85, "score": 0.0, "reason": "says not discussed; ref Q4 2027 op income, 2028 profitability"}
+{"arm": "120b", "id": 86, "score": 1.0, "reason": "correctly says not discussed"}
+{"arm": "20b", "id": 86, "score": 1.0, "reason": "same"}
+{"arm": "120b", "id": 87, "score": 1.0, "reason": "correctly says not discussed"}
+{"arm": "20b", "id": 87, "score": 1.0, "reason": "same"}
+{"arm": "120b", "id": 88, "score": 1.0, "reason": "correctly says not discussed"}
+{"arm": "20b", "id": 88, "score": 1.0, "reason": "same"}
+{"arm": "120b", "id": 89, "score": 1.0, "reason": "same"}
+{"arm": "20b", "id": 89, "score": 1.0, "reason": "correctly says not discussed"}
+{"arm": "120b", "id": 90, "score": 1.0, "reason": "correctly says not discussed"}
+{"arm": "20b", "id": 90, "score": 1.0, "reason": "same"}
+{"arm": "120b", "id": 91, "score": 1.0, "reason": "same"}
+{"arm": "20b", "id": 91, "score": 1.0, "reason": "correctly says not discussed"}
+{"arm": "120b", "id": 92, "score": 1.0, "reason": "same"}
+{"arm": "20b", "id": 92, "score": 1.0, "reason": "correctly says not discussed"}
+{"arm": "120b", "id": 93, "score": 1.0, "reason": "correctly says not discussed"}
+{"arm": "20b", "id": 93, "score": 1.0, "reason": "same"}
+{"arm": "120b", "id": 94, "score": 1.0, "reason": "same"}
+{"arm": "20b", "id": 94, "score": 1.0, "reason": "correctly says not discussed"}
+{"arm": "120b", "id": 95, "score": 1.0, "reason": "correctly says not discussed"}
+{"arm": "20b", "id": 95, "score": 1.0, "reason": "same"}
+{"arm": "120b", "id": 96, "score": 1.0, "reason": "same"}
+{"arm": "20b", "id": 96, "score": 1.0, "reason": "correctly says not discussed"}
+{"arm": "120b", "id": 97, "score": 1.0, "reason": "same"}
+{"arm": "20b", "id": 97, "score": 1.0, "reason": "correctly says not discussed"}
+{"arm": "120b", "id": 98, "score": 1.0, "reason": "same"}
+{"arm": "20b", "id": 98, "score": 1.0, "reason": "correctly says not discussed"}
+{"arm": "120b", "id": 99, "score": 1.0, "reason": "same"}
+{"arm": "20b", "id": 99, "score": 1.0, "reason": "correctly says not discussed"}
