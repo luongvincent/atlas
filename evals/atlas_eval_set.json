@@ -470,5 +470,1153 @@
     "question": "How much stock did Palantir buy back this quarter?",
     "reference": "The call did not discuss share buybacks.",
     "evidence": []
+  },
+  {
+    "id": 30,
+    "ticker": "AAPL",
+    "quarter": "Q3 2026",
+    "type": "fact",
+    "answerable": true,
+    "question": "How much cash did Apple return to shareholders this quarter?",
+    "reference": "Apple returned $33 billion to shareholders: $4 billion in dividends and equivalents and $25.8 billion in share repurchases.",
+    "evidence": [
+      {
+        "chunk_id": "AAPL:Q3 2026:2:9",
+        "quote": "During the quarter, we returned $33 billion to shareholders. This included $4 billion in dividends and equivalents and $25.8 billion in share repurchases."
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "ticker": "AAPL",
+    "quarter": "Q3 2026",
+    "type": "fact",
+    "answerable": true,
+    "question": "How did Apple's Mac business do this quarter?",
+    "reference": "Mac revenue was $10.4 billion, up 29% year over year and a June quarter record, driven by MacBook Neo and MacBook Pro.",
+    "evidence": [
+      {
+        "chunk_id": "AAPL:Q3 2026:2:3",
+        "quote": "Mac revenue was $10.4 billion, up 29% year-over-year, a new June quarter record, driven by the strength of MacBook Neo and MacBook Pro"
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "ticker": "AAPL",
+    "quarter": "Q3 2026",
+    "type": "guidance",
+    "answerable": true,
+    "question": "What gross margin does Apple expect next quarter?",
+    "reference": "Apple expects gross margin of 47% to 48% in the September quarter, including a benefit of about one percentage point from tariff refunds.",
+    "evidence": [
+      {
+        "chunk_id": "AAPL:Q3 2026:2:12",
+        "quote": "We expect gross margin to be between 47%-48%. This includes an expected benefit of approximately one percentage point related to tariff refunds."
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "ticker": "AAPL",
+    "quarter": "Q3 2026",
+    "type": "hedge",
+    "answerable": true,
+    "question": "What did Apple say about memory costs?",
+    "reference": "Apple paid significantly more for memory in the June quarter than in March, partly offset by carry-in inventory. It expects even higher memory costs in September, partly offset by carry-in inventory and cheaper non-memory parts, and said memory prices beyond September keep rising and could increasingly affect the business.",
+    "evidence": [
+      {
+        "chunk_id": "AAPL:Q3 2026:10:0",
+        "quote": "For September, we expect to pay even higher memory costs"
+      },
+      {
+        "chunk_id": "AAPL:Q3 2026:10:1",
+        "quote": "we see the market pricing for memory continuing to increase, which could drive an increasing impact on our business"
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "ticker": "AAPL",
+    "quarter": "Q3 2026",
+    "type": "qa",
+    "answerable": true,
+    "question": "What did Erik Woodring from Morgan Stanley ask Apple?",
+    "reference": "Erik Woodring asked about pricing: whether Apple would sign multi-year supply agreements to lock in prices and whether its price increases aim to protect gross profit dollars or gross margin. His follow-up asked why services growth of 12% came in a bit below guidance.",
+    "evidence": [
+      {
+        "chunk_id": "AAPL:Q3 2026:31:0",
+        "quote": "is it your intention to pursue some of these multi-year LTAs with your suppliers"
+      },
+      {
+        "chunk_id": "AAPL:Q3 2026:35:0",
+        "quote": "12% services growth was just a bit below your guidance"
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "ticker": "AAPL",
+    "quarter": "Q3 2026",
+    "type": "qa",
+    "answerable": true,
+    "question": "Will Siri AI launch in Europe and China?",
+    "reference": "Not at first. Tim Cook said Apple is working with the European Commission to find a way to offer Siri AI in the EU, where it will be offered on the Mac. In China, Apple just got approval for the original Apple Intelligence features, and more work is needed for Siri AI.",
+    "evidence": [
+      {
+        "chunk_id": "AAPL:Q3 2026:63:0",
+        "quote": "It is offered or will be offered for the Mac there"
+      },
+      {
+        "chunk_id": "AAPL:Q3 2026:63:0",
+        "quote": "there will be more work required down the road for Siri AI"
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "ticker": "NVDA",
+    "quarter": "Q2 2027",
+    "type": "guidance",
+    "answerable": true,
+    "question": "What revenue does NVIDIA expect next quarter?",
+    "reference": "NVIDIA expects third-quarter revenue of $108 billion, plus or minus 2%, with Vera Rubin making up about 20% of data center revenue.",
+    "evidence": [
+      {
+        "chunk_id": "NVDA:Q2 2027:2:20",
+        "quote": "Total revenue is expected to be $108 billion, plus or minus 2%."
+      },
+      {
+        "chunk_id": "NVDA:Q2 2027:2:20",
+        "quote": "We see Vera Rubin accounting for about 20% of data center revenue in Q3."
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "ticker": "NVDA",
+    "quarter": "Q2 2027",
+    "type": "fact",
+    "answerable": true,
+    "question": "How much did NVIDIA return to shareholders this quarter?",
+    "reference": "A record $26 billion: $20 billion through share repurchases and $6 billion through its quarterly dividend of $0.25 per share.",
+    "evidence": [
+      {
+        "chunk_id": "NVDA:Q2 2027:2:20",
+        "quote": "In Q2, we returned a record $26 billion to shareholders, $20 billion through share repurchases and $6 billion through our quarterly dividend of $0.25 per share"
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "ticker": "NVDA",
+    "quarter": "Q2 2027",
+    "type": "fact",
+    "answerable": true,
+    "question": "How much did NVIDIA sell to China, and what does it expect there?",
+    "reference": "Less than 1% of data center revenue came from Hopper H200 products shipped to China under U.S. licenses, and because of geopolitical uncertainty there is no China data center compute revenue in its outlook.",
+    "evidence": [
+      {
+        "chunk_id": "NVDA:Q2 2027:2:19",
+        "quote": "we shipped less than 1% of our total data center revenue in Hopper 200 products to customers based in China"
+      },
+      {
+        "chunk_id": "NVDA:Q2 2027:2:19",
+        "quote": "there is no China data center compute revenue in our forward outlook"
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "ticker": "NVDA",
+    "quarter": "Q2 2027",
+    "type": "fact",
+    "answerable": true,
+    "question": "What did NVIDIA announce with AWS?",
+    "reference": "An expanded partnership: AWS will deploy an additional 2 million NVIDIA GPUs from this quarter through the second quarter of fiscal 2029, along with Vera CPUs, serve NVIDIA's Nemotron models on Bedrock and SageMaker, and use NVIDIA's physical AI stack for its warehouse robots.",
+    "evidence": [
+      {
+        "chunk_id": "NVDA:Q2 2027:2:1",
+        "quote": "AWS is deploying an additional 2 million GPUs starting this quarter through the second quarter of fiscal '29"
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "ticker": "NVDA",
+    "quarter": "Q2 2027",
+    "type": "hedge",
+    "answerable": true,
+    "question": "How did NVIDIA respond to worries about circular financing of AI labs?",
+    "reference": "NVIDIA said it knows some will call its support for AI labs circular financing but sees it differently: it expects excellent returns and limited risk because its compute is fungible and can be redeployed to other customers.",
+    "evidence": [
+      {
+        "chunk_id": "NVDA:Q2 2027:2:17",
+        "quote": "we know some will call this circular financing. We see it differently."
+      },
+      {
+        "chunk_id": "NVDA:Q2 2027:2:18",
+        "quote": "our risk is limited. The NVIDIA compute platform is fungible and durable and can be redeployed to support other customers"
+      }
+    ]
+  },
+  {
+    "id": 41,
+    "ticker": "NVDA",
+    "quarter": "Q2 2027",
+    "type": "qa",
+    "answerable": true,
+    "question": "What did Vivek Arya from Bank of America ask?",
+    "reference": "Vivek Arya asked whether NVIDIA's ecosystem commitments add up to about $500 billion over several years, how much is cash in fiscal 2028, and how NVIDIA balances investing in labs like OpenAI and Anthropic that are designing their own custom chips.",
+    "evidence": [
+      {
+        "chunk_id": "NVDA:Q2 2027:13:0",
+        "quote": "I get to a number of about $500 billion or so"
+      },
+      {
+        "chunk_id": "NVDA:Q2 2027:13:0",
+        "quote": "both of them are designing their own custom chips"
+      }
+    ]
+  },
+  {
+    "id": 42,
+    "ticker": "NVDA",
+    "quarter": "Q2 2027",
+    "type": "qa",
+    "answerable": true,
+    "question": "Which supply constraint is NVIDIA's biggest, according to Jensen Huang?",
+    "reference": "Asked by Jim Schneider of Goldman Sachs to rank the constraints, Jensen Huang did not single one out: he said the entire supply chain is challenged, NVIDIA has supply for about 70% growth, and demand is much higher.",
+    "evidence": [
+      {
+        "chunk_id": "NVDA:Q2 2027:23:0",
+        "quote": "rank order some of the most acute constraints"
+      },
+      {
+        "chunk_id": "NVDA:Q2 2027:24:0",
+        "quote": "I think the answer is our entire supply chain is challenged"
+      }
+    ]
+  },
+  {
+    "id": 43,
+    "ticker": "INTC",
+    "quarter": "Q1 2026",
+    "type": "fact",
+    "answerable": true,
+    "question": "How did Intel's data center business (DCAI) do this quarter?",
+    "reference": "DCAI revenue was $5.1 billion, up 7% from the previous quarter and 22% from a year ago, well above Intel's expectations.",
+    "evidence": [
+      {
+        "chunk_id": "INTC:Q1 2026:1:4",
+        "quote": "DCAI revenue was $5.1 billion, an increase of 7% sequentially and 22% year-over-year"
+      }
+    ]
+  },
+  {
+    "id": 44,
+    "ticker": "INTC",
+    "quarter": "Q1 2026",
+    "type": "fact",
+    "answerable": true,
+    "question": "How did Intel Foundry do this quarter?",
+    "reference": "Intel Foundry revenue was $5.4 billion, up 20% sequentially, with $174 million from external customers. It posted a $2.4 billion operating loss, $72 million better than the prior quarter.",
+    "evidence": [
+      {
+        "chunk_id": "INTC:Q1 2026:1:5",
+        "quote": "Intel Foundry delivered revenue of $5.4 billion, up 20% sequentially"
+      },
+      {
+        "chunk_id": "INTC:Q1 2026:1:5",
+        "quote": "External foundry revenue was $174 million in the quarter."
+      },
+      {
+        "chunk_id": "INTC:Q1 2026:1:6",
+        "quote": "Intel Foundry operating loss in Q1 was $2.4 billion"
+      }
+    ]
+  },
+  {
+    "id": 45,
+    "ticker": "INTC",
+    "quarter": "Q1 2026",
+    "type": "guidance",
+    "answerable": true,
+    "question": "What does Intel plan for capital spending this year?",
+    "reference": "Intel now expects 2026 capital spending to be flat with last year, up from its earlier view of flat to down. Spending on buildings will fall a lot, while tool spending rises about 25% year over year.",
+    "evidence": [
+      {
+        "chunk_id": "INTC:Q1 2026:1:10",
+        "quote": "We forecast capital expenditures in 2026 to be flat to last year versus our prior expectation of flat to down"
+      },
+      {
+        "chunk_id": "INTC:Q1 2026:9:0",
+        "quote": "tool spending will be up year-over-year ~25% or so"
+      }
+    ]
+  },
+  {
+    "id": 46,
+    "ticker": "INTC",
+    "quarter": "Q1 2026",
+    "type": "hedge",
+    "answerable": true,
+    "question": "How much demand is Intel missing because of supply shortages?",
+    "reference": "Dave Zinsner would not give a specific number; he said only that the missed demand is in the billions of dollars, meaning it is meaningful.",
+    "evidence": [
+      {
+        "chunk_id": "INTC:Q1 2026:28:0",
+        "quote": "I probably do not want to put a specific number on it."
+      },
+      {
+        "chunk_id": "INTC:Q1 2026:28:0",
+        "quote": "So it is meaningful."
+      }
+    ]
+  },
+  {
+    "id": 47,
+    "ticker": "INTC",
+    "quarter": "Q1 2026",
+    "type": "qa",
+    "answerable": true,
+    "question": "What did Ross Seymore from Deutsche Bank ask Intel?",
+    "reference": "Ross Seymore asked whether Intel's server CPU strength comes from high market demand or real competitive advantage over x86 and ARM rivals. His follow-up asked whether scaling supply needs more capital spending, which could challenge the plan not to spend on 14A until it has customers.",
+    "evidence": [
+      {
+        "chunk_id": "INTC:Q1 2026:12:0",
+        "quote": "can you talk about how Intel Corporation is positioned competitively?"
+      },
+      {
+        "chunk_id": "INTC:Q1 2026:16:0",
+        "quote": "does CapEx need to go up"
+      }
+    ]
+  },
+  {
+    "id": 48,
+    "ticker": "INTC",
+    "quarter": "Q1 2026",
+    "type": "qa",
+    "answerable": true,
+    "question": "What did Intel say about demand for its advanced packaging?",
+    "reference": "Asked by C.J. Muse about advanced packaging, Dave Zinsner said demand is running at billions of dollars per year rather than the hundreds of millions he expected, and that he expects it to earn at least foundry-average gross margins over time.",
+    "evidence": [
+      {
+        "chunk_id": "INTC:Q1 2026:41:0",
+        "quote": "what we are seeing is demand in the billions of dollars per year kind of level"
+      },
+      {
+        "chunk_id": "INTC:Q1 2026:41:0",
+        "quote": "We would expect this to be at least at foundry average gross margins over time."
+      }
+    ]
+  },
+  {
+    "id": 49,
+    "ticker": "F",
+    "quarter": "Q1 2026",
+    "type": "fact",
+    "answerable": true,
+    "question": "How did Ford's electric vehicle unit, Model e, do this quarter?",
+    "reference": "Model e lost $777 million in EBIT, though losses on its first-generation EVs improved by nearly 35%. Ford expects Q1 to be Model e's strongest quarter of the year.",
+    "evidence": [
+      {
+        "chunk_id": "F:Q1 2026:3:6",
+        "quote": "For Ford Model e, EBIT was a loss of $777 million"
+      },
+      {
+        "chunk_id": "F:Q1 2026:3:7",
+        "quote": "nearly 35% improvement in our Gen 1 losses"
+      }
+    ]
+  },
+  {
+    "id": 50,
+    "ticker": "F",
+    "quarter": "Q1 2026",
+    "type": "fact",
+    "answerable": true,
+    "question": "How did Ford Pro do this quarter?",
+    "reference": "Ford Pro earned $1.7 billion in EBIT despite production disruptions from the Novelis aluminum shortage, and paid software subscriptions grew 30% to 879,000.",
+    "evidence": [
+      {
+        "chunk_id": "F:Q1 2026:3:4",
+        "quote": "Ford Pro achieved EBIT of $1.7 billion"
+      },
+      {
+        "chunk_id": "F:Q1 2026:3:5",
+        "quote": "Paid software subscriptions grew to 879,000, a 30% year-over-year increase"
+      }
+    ]
+  },
+  {
+    "id": 51,
+    "ticker": "F",
+    "quarter": "Q1 2026",
+    "type": "fact",
+    "answerable": true,
+    "question": "Why was Ford's free cash flow negative this quarter?",
+    "reference": "Adjusted free cash flow was a use of $1.9 billion, more than explained by unfavorable timing differences, higher net spending and changes in working capital. Ford expects timing and working capital to turn favorable over the full year.",
+    "evidence": [
+      {
+        "chunk_id": "F:Q1 2026:3:3",
+        "quote": "Adjusted free cash flow was a use of $1.9 billion in the quarter, more than explained by unfavorable timing differences, higher net spending, and changes in working capital"
+      }
+    ]
+  },
+  {
+    "id": 52,
+    "ticker": "F",
+    "quarter": "Q1 2026",
+    "type": "guidance",
+    "answerable": true,
+    "question": "How much will higher commodity costs hurt Ford this year?",
+    "reference": "Ford now expects commodity headwinds of just over $2 billion, about $1 billion more than its earlier estimate, mainly from higher aluminum prices caused by global supply constraints.",
+    "evidence": [
+      {
+        "chunk_id": "F:Q1 2026:3:9",
+        "quote": "we now expect commodity headwinds of just above $2 billion, about $1 billion higher than our previous estimate, largely due to higher aluminum pricing driven by global supply constraints"
+      }
+    ]
+  },
+  {
+    "id": 53,
+    "ticker": "F",
+    "quarter": "Q1 2026",
+    "type": "qa",
+    "answerable": true,
+    "question": "When does Ford expect the Novelis aluminum mill to come back?",
+    "reference": "Kumar Galhotra said Ford still expects the hot mill to restart in May, with the restart and ramp-up enablers on track, and has contingency plans with extra aluminum supply in case it slips.",
+    "evidence": [
+      {
+        "chunk_id": "F:Q1 2026:7:0",
+        "quote": "We are still expecting the hot mill to restart in May."
+      },
+      {
+        "chunk_id": "F:Q1 2026:7:0",
+        "quote": "we have contingency plans in place"
+      }
+    ]
+  },
+  {
+    "id": 54,
+    "ticker": "F",
+    "quarter": "Q1 2026",
+    "type": "qa",
+    "answerable": true,
+    "question": "What did Andrew Percoco from Morgan Stanley ask Ford?",
+    "reference": "Andrew Percoco asked why Ford raised full-year guidance by only $500 million after beating first-quarter expectations by about $2.5 billion, and asked for Jim Farley's view on possible partnerships with Chinese automakers and Chinese vehicles entering the U.S.",
+    "evidence": [
+      {
+        "chunk_id": "F:Q1 2026:14:0",
+        "quote": "if your guide is only increasing by $500 million"
+      },
+      {
+        "chunk_id": "F:Q1 2026:14:0",
+        "quote": "potential partnerships between Ford and some Chinese OEMs"
+      }
+    ]
+  },
+  {
+    "id": 55,
+    "ticker": "F",
+    "quarter": "Q1 2026",
+    "type": "hedge",
+    "answerable": true,
+    "question": "What is Ford's stance on Chinese automakers selling in the U.S.?",
+    "reference": "Jim Farley said Ford uses global partnerships and IP sharing, including with Chinese automakers, outside the U.S., but wants a level playing field at home and is extremely protective of the U.S. market. He did not say what specific policies that means.",
+    "evidence": [
+      {
+        "chunk_id": "F:Q1 2026:16:0",
+        "quote": "we are fully committed to a level playing field in the U.S. and to safeguarding our home market"
+      },
+      {
+        "chunk_id": "F:Q1 2026:16:0",
+        "quote": "In the U.S. itself, we are extremely protective, as we should be"
+      }
+    ]
+  },
+  {
+    "id": 56,
+    "ticker": "PLTR",
+    "quarter": "Q2 2026",
+    "type": "guidance",
+    "answerable": true,
+    "question": "What does Palantir expect for next quarter?",
+    "reference": "For Q3 2026 Palantir expects revenue of $2.16 billion to $2.164 billion and adjusted operating income of $1.292 billion to $1.296 billion.",
+    "evidence": [
+      {
+        "chunk_id": "PLTR:Q2 2026:3:9",
+        "quote": "For Q3 2026, we expect revenue of between $2.16 billion and $2.164 billion and adjusted income from operations of between $1.292 billion and $1.296 billion"
+      }
+    ]
+  },
+  {
+    "id": 57,
+    "ticker": "PLTR",
+    "quarter": "Q2 2026",
+    "type": "fact",
+    "answerable": true,
+    "question": "What was Palantir's net dollar retention?",
+    "reference": "Net dollar retention was 157%, up 700 basis points (7 percentage points) from the previous quarter.",
+    "evidence": [
+      {
+        "chunk_id": "PLTR:Q2 2026:3:5",
+        "quote": "Net dollar retention was 157%, an increase of 700 basis points from last quarter."
+      }
+    ]
+  },
+  {
+    "id": 58,
+    "ticker": "PLTR",
+    "quarter": "Q2 2026",
+    "type": "fact",
+    "answerable": true,
+    "question": "How many large deals did Palantir close this quarter?",
+    "reference": "Palantir closed 220 deals worth at least $1 million, including 98 worth at least $5 million and 73 worth at least $10 million, all record highs.",
+    "evidence": [
+      {
+        "chunk_id": "PLTR:Q2 2026:1:1",
+        "quote": "We closed 220 deals worth $1 million or more, of which 98 deals were worth $5 million or more and 73 deals were worth $10 million or more"
+      }
+    ]
+  },
+  {
+    "id": 59,
+    "ticker": "PLTR",
+    "quarter": "Q2 2026",
+    "type": "fact",
+    "answerable": true,
+    "question": "What was Palantir's gross margin, and what affected it?",
+    "reference": "Adjusted gross margin was 86%. It reflected higher costs from Palantir taking on cloud hosting for one of its government customers.",
+    "evidence": [
+      {
+        "chunk_id": "PLTR:Q2 2026:3:6",
+        "quote": "Adjusted gross margin, which excludes stock-based compensation expense, was 86% for the quarter and reflects an increase in costs associated with taking on cloud hosting for one of our government customers"
+      }
+    ]
+  },
+  {
+    "id": 60,
+    "ticker": "PLTR",
+    "quarter": "Q2 2026",
+    "type": "hedge",
+    "answerable": true,
+    "question": "What did Palantir say about its expenses going forward?",
+    "reference": "Adjusted expense was $741 million, up 14% from the prior quarter, and Palantir expects a significant ramp in expenses in the third quarter because of the seasonal timing of new hires and other product and marketing initiatives.",
+    "evidence": [
+      {
+        "chunk_id": "PLTR:Q2 2026:3:7",
+        "quote": "Q2 adjusted expense was $741 million, up 14% sequentially"
+      },
+      {
+        "chunk_id": "PLTR:Q2 2026:3:7",
+        "quote": "we expect a significant ramp in expense in the third quarter due to the seasonality of new hire starts"
+      }
+    ]
+  },
+  {
+    "id": 61,
+    "ticker": "PLTR",
+    "quarter": "Q2 2026",
+    "type": "qa",
+    "answerable": true,
+    "question": "What did Gil Luria from D.A. Davidson ask Palantir?",
+    "reference": "Gil Luria asked whether customers that rely on one AI lab are stuck if that lab's model stops being the best or gets pulled, and whether Palantir can swap in another model. Alex Karp said Palantir already does this across the U.S. government with a product that lets customers switch out models.",
+    "evidence": [
+      {
+        "chunk_id": "PLTR:Q2 2026:15:0",
+        "quote": "if the model gets pulled, then you as a customer are stuck"
+      },
+      {
+        "chunk_id": "PLTR:Q2 2026:16:0",
+        "quote": "We have a product that allows you to switch out models."
+      }
+    ]
+  },
+  {
+    "id": 62,
+    "ticker": "SNAP",
+    "quarter": "Q2 2026",
+    "type": "fact",
+    "answerable": true,
+    "question": "How many people use Snapchat?",
+    "reference": "Snapchat had 971 million monthly active users and 493 million daily active users in the quarter.",
+    "evidence": [
+      {
+        "chunk_id": "SNAP:Q2 2026:2:2",
+        "quote": "Monthly active users grew to 971 million and daily active users reached 493 million."
+      }
+    ]
+  },
+  {
+    "id": 63,
+    "ticker": "SNAP",
+    "quarter": "Q2 2026",
+    "type": "fact",
+    "answerable": true,
+    "question": "How much revenue did Snap make this quarter, and where did it come from?",
+    "reference": "Revenue grew 19% to $1.6 billion. Advertising revenue grew 9% to $1.28 billion, and other revenue (mainly subscriptions like Snapchat+) grew 85% to $316 million.",
+    "evidence": [
+      {
+        "chunk_id": "SNAP:Q2 2026:2:2",
+        "quote": "Revenue increased 19% year-over-year to $1.6 billion. Advertising revenue grew 9% to $1.28 billion, while other revenue grew 85% to $316 million."
+      }
+    ]
+  },
+  {
+    "id": 64,
+    "ticker": "SNAP",
+    "quarter": "Q2 2026",
+    "type": "fact",
+    "answerable": true,
+    "question": "Is Snap profitable?",
+    "reference": "Not on a net basis: Snap had a net loss of $164 million, $99 million better than a year ago. Adjusted EBITDA rose $208 million to $250 million, and free cash flow was $121 million.",
+    "evidence": [
+      {
+        "chunk_id": "SNAP:Q2 2026:3:1",
+        "quote": "Net loss improved by $99 million to $164 million, and adjusted EBITDA increased by $208 million year-over-year to $250 million"
+      },
+      {
+        "chunk_id": "SNAP:Q2 2026:3:1",
+        "quote": "free cash flow was $121 million"
+      }
+    ]
+  },
+  {
+    "id": 65,
+    "ticker": "SNAP",
+    "quarter": "Q2 2026",
+    "type": "guidance",
+    "answerable": true,
+    "question": "What does Snap expect for next quarter?",
+    "reference": "Snap guided Q3 revenue of $1.70 billion to $1.74 billion and adjusted EBITDA of $300 million to $350 million.",
+    "evidence": [
+      {
+        "chunk_id": "SNAP:Q2 2026:3:4",
+        "quote": "Our guidance range for Q3 revenue is $1.70 billion to $1.74 billion."
+      },
+      {
+        "chunk_id": "SNAP:Q2 2026:3:5",
+        "quote": "we estimate that adjusted EBITDA will be between $300 million and $350 million in Q3"
+      }
+    ]
+  },
+  {
+    "id": 66,
+    "ticker": "SNAP",
+    "quarter": "Q2 2026",
+    "type": "guidance",
+    "answerable": true,
+    "question": "Why did Snap raise its infrastructure cost forecast?",
+    "reference": "Snap now expects full-year infrastructure costs of $1.65 billion to $1.70 billion, up from $1.60 billion to $1.65 billion, mainly to invest more in the AI and machine learning infrastructure needed to support revenue growth.",
+    "evidence": [
+      {
+        "chunk_id": "SNAP:Q2 2026:3:4",
+        "quote": "now anticipate full year infrastructure costs of $1.65 billion to $1.70 billion, compared with our prior guidance of $1.60 billion to $1.65 billion"
+      },
+      {
+        "chunk_id": "SNAP:Q2 2026:3:4",
+        "quote": "The increase primarily reflects additional investment in the AI and machine learning infrastructure needed to support revenue growth."
+      }
+    ]
+  },
+  {
+    "id": 67,
+    "ticker": "SNAP",
+    "quarter": "Q2 2026",
+    "type": "hedge",
+    "answerable": true,
+    "question": "What legal and regulatory risks did Snap flag?",
+    "reference": "Snap pointed to growing regulatory scrutiny of youth-related issues and several U.S. trials later this year. It said outcomes are uncertain but could force significant product changes, raise compliance and legal costs and payments, and hurt user growth and engagement.",
+    "evidence": [
+      {
+        "chunk_id": "SNAP:Q2 2026:3:6",
+        "quote": "increased regulatory scrutiny on youth-related issues and several trials scheduled in the United States later this year"
+      },
+      {
+        "chunk_id": "SNAP:Q2 2026:3:6",
+        "quote": "negative impacts to user growth and engagement"
+      }
+    ]
+  },
+  {
+    "id": 68,
+    "ticker": "SNAP",
+    "quarter": "Q2 2026",
+    "type": "hedge",
+    "answerable": true,
+    "question": "When does Snap expect its Specs glasses to reach mass market?",
+    "reference": "Evan Spiegel said mass-market consumer adoption of Specs is likely not until toward the end of the decade, and that weight and cost will need to come down before unit volumes pick up meaningfully.",
+    "evidence": [
+      {
+        "chunk_id": "SNAP:Q2 2026:34:1",
+        "quote": "I think it will be towards the end of the decade before we see mass market consumer adoption."
+      }
+    ]
+  },
+  {
+    "id": 69,
+    "ticker": "SNAP",
+    "quarter": "Q2 2026",
+    "type": "qa",
+    "answerable": true,
+    "question": "What did Rich Greenfield ask Snap?",
+    "reference": "Rich Greenfield asked what Specs preorder volumes look like ahead of the September launch event, and how much the World Cup boosted Q2 revenue. Evan Spiegel said interest is huge for a high-consideration $2,195 product. Doug Hott said the World Cup helped, but Q3 guidance assumes that spending normalizes and faces a tougher comparison.",
+    "evidence": [
+      {
+        "chunk_id": "SNAP:Q2 2026:14:0",
+        "quote": "any sense of like what preorder volumes look like"
+      },
+      {
+        "chunk_id": "SNAP:Q2 2026:14:0",
+        "quote": "could you size for us like what the World Cup means?"
+      },
+      {
+        "chunk_id": "SNAP:Q2 2026:16:0",
+        "quote": "our guidance reflects the expected normalization of World Cup-related spending"
+      }
+    ]
+  },
+  {
+    "id": 70,
+    "ticker": "SNAP",
+    "quarter": "Q2 2026",
+    "type": "qa",
+    "answerable": true,
+    "question": "How much room does Snap see to grow paid subscribers?",
+    "reference": "Asked by Shweta Khajuria, Evan Spiegel said fewer than 3% of monthly users pay today. He said it's early, but other app-based subscription products typically reach about 7% to 12% penetration over the long term, so there is headroom, with Lens+ as a new driver.",
+    "evidence": [
+      {
+        "chunk_id": "SNAP:Q2 2026:30:0",
+        "quote": "you mentioned less than 3% of MAUs is where you are at"
+      },
+      {
+        "chunk_id": "SNAP:Q2 2026:31:0",
+        "quote": "penetration is typically around 7% to, let's call it, 12% over the long term"
+      }
+    ]
+  },
+  {
+    "id": 71,
+    "ticker": "AMZN",
+    "quarter": "Q2 2026",
+    "type": "fact",
+    "answerable": true,
+    "question": "What were Amazon's revenue and operating income this quarter?",
+    "reference": "Amazon reported $200.6 billion in revenue, up 20% year over year, and operating income of $27.5 billion, up 43%.",
+    "evidence": [
+      {
+        "chunk_id": "AMZN:Q2 2026:2:0",
+        "quote": "We're reporting $200.6 billion in revenue, up 20% year-over-year. Operating income was $27.5 billion, up 43% year-over-year."
+      }
+    ]
+  },
+  {
+    "id": 72,
+    "ticker": "AMZN",
+    "quarter": "Q2 2026",
+    "type": "fact",
+    "answerable": true,
+    "question": "How did AWS do this quarter?",
+    "reference": "AWS revenue was $42.2 billion, up 36.7% year over year, its fifth straight quarter of accelerating growth. Operating income was $16.6 billion, and the backlog was $496 billion.",
+    "evidence": [
+      {
+        "chunk_id": "AMZN:Q2 2026:3:5",
+        "quote": "AWS segment, revenue was $42.2 billion, up 36.7% year-over-year"
+      },
+      {
+        "chunk_id": "AMZN:Q2 2026:3:6",
+        "quote": "AWS operating income was $16.6 billion"
+      },
+      {
+        "chunk_id": "AMZN:Q2 2026:2:0",
+        "quote": "Our backlog stands at $496 billion"
+      }
+    ]
+  },
+  {
+    "id": 73,
+    "ticker": "AMZN",
+    "quarter": "Q2 2026",
+    "type": "fact",
+    "answerable": true,
+    "question": "Were there one-time items in Amazon's operating income?",
+    "reference": "Yes. Two items cut expenses by about $1.2 billion: roughly $600 million in tariff refunds (in North America) and roughly $600 million from a change in the fair value of energy contracts (mainly in AWS).",
+    "evidence": [
+      {
+        "chunk_id": "AMZN:Q2 2026:3:0",
+        "quote": "This includes the benefit from two items that reduced expenses by approximately $1.2 billion during the quarter."
+      },
+      {
+        "chunk_id": "AMZN:Q2 2026:3:0",
+        "quote": "we received tariff-related refunds of approximately $600 million"
+      },
+      {
+        "chunk_id": "AMZN:Q2 2026:3:1",
+        "quote": "we recorded a separate benefit of approximately $600 million related to the change in fair value measurement of energy contracts"
+      }
+    ]
+  },
+  {
+    "id": 74,
+    "ticker": "AMZN",
+    "quarter": "Q2 2026",
+    "type": "fact",
+    "answerable": true,
+    "question": "How big is Amazon's advertising business?",
+    "reference": "Amazon Ads generated $19.8 billion of revenue in the quarter, up 26% year over year, with Sponsored Products as the largest offering.",
+    "evidence": [
+      {
+        "chunk_id": "AMZN:Q2 2026:2:19",
+        "quote": "generating $19.8 billion of revenue, up 26% year-over-year"
+      }
+    ]
+  },
+  {
+    "id": 75,
+    "ticker": "AMZN",
+    "quarter": "Q2 2026",
+    "type": "guidance",
+    "answerable": true,
+    "question": "How much does Amazon plan to spend on capital expenditures this year?",
+    "reference": "Amazon now expects about $220 billion in cash capital spending in 2026, up from its earlier estimate of about $200 billion because memory costs have risen. Andy Jassy said even that won't give it enough capacity for all its 2026 demand.",
+    "evidence": [
+      {
+        "chunk_id": "AMZN:Q2 2026:2:13",
+        "quote": "We now believe we will spend approximately $220 billion in cash CapEx in 2026. The higher cost of memory pushing this number up from our prior estimate of about $200 billion."
+      },
+      {
+        "chunk_id": "AMZN:Q2 2026:2:13",
+        "quote": "we will still not have enough capacity to meet all the demand we have in 2026"
+      }
+    ]
+  },
+  {
+    "id": 76,
+    "ticker": "AMZN",
+    "quarter": "Q2 2026",
+    "type": "guidance",
+    "answerable": true,
+    "question": "What does Amazon expect for next quarter?",
+    "reference": "Amazon expects Q3 net sales of $197 billion to $202 billion and operating income of $22.5 billion to $26.5 billion. Growth slows partly because Prime Day moved into Q2; excluding Prime Day, Q3 growth would be nearly 400 basis points higher.",
+    "evidence": [
+      {
+        "chunk_id": "AMZN:Q2 2026:3:8",
+        "quote": "Q3 net sales are expected to be between $197 billion and $202 billion."
+      },
+      {
+        "chunk_id": "AMZN:Q2 2026:3:9",
+        "quote": "Q3 operating income is expected to be between $22.5 billion and $26.5 billion."
+      }
+    ]
+  },
+  {
+    "id": 77,
+    "ticker": "AMZN",
+    "quarter": "Q2 2026",
+    "type": "hedge",
+    "answerable": true,
+    "question": "Will AWS keep its high profit margins?",
+    "reference": "Brian Olsavsky said AWS margins rose 650 basis points year over year (520 excluding a one-time derivative gain) but cautioned they will fluctuate with investment levels and the mix of products and of AI versus non-AI work.",
+    "evidence": [
+      {
+        "chunk_id": "AMZN:Q2 2026:6:0",
+        "quote": "we're up 650 basis points year-over-year. 520 basis points if you exclude the derivative accounting gain"
+      },
+      {
+        "chunk_id": "AMZN:Q2 2026:6:0",
+        "quote": "We've said before, these margins will fluctuate."
+      }
+    ]
+  },
+  {
+    "id": 78,
+    "ticker": "AMZN",
+    "quarter": "Q2 2026",
+    "type": "qa",
+    "answerable": true,
+    "question": "Is Amazon building its own frontier AI model?",
+    "reference": "Yes. Asked by Doug Anmuth, Andy Jassy said AWS can succeed without its own frontier model because no single model will win, but Amazon is pursuing one anyway for more control over cost, priorities and speed. He expects at least a half dozen comparable models within a few years, all in Bedrock, one of them Amazon's.",
+    "evidence": [
+      {
+        "chunk_id": "AMZN:Q2 2026:5:0",
+        "quote": "does Amazon need its own leading model toward the frontier?"
+      },
+      {
+        "chunk_id": "AMZN:Q2 2026:7:2",
+        "quote": "we are pursuing our own frontier model"
+      }
+    ]
+  },
+  {
+    "id": 79,
+    "ticker": "AMZN",
+    "quarter": "Q2 2026",
+    "type": "qa",
+    "answerable": true,
+    "question": "Will Amazon sell its Trainium chips outside AWS?",
+    "reference": "Possibly. Asked by Brian Nowak, Andy Jassy said a growing number of customers want Trainium chips separate from AWS's cloud, Amazon is actively exploring it, and there is a real chance it will do so in the future.",
+    "evidence": [
+      {
+        "chunk_id": "AMZN:Q2 2026:12:0",
+        "quote": "selling Trainium at some point to third-party data centers"
+      },
+      {
+        "chunk_id": "AMZN:Q2 2026:13:2",
+        "quote": "I expect there's a real chance we'll do that in the future"
+      }
+    ]
+  },
+  {
+    "id": 80,
+    "ticker": "PLUG",
+    "quarter": "Q2 2026",
+    "type": "fact",
+    "answerable": true,
+    "question": "What were Plug Power's revenue and gross margin this quarter?",
+    "reference": "Revenue was $178 million, up about 9% from the first quarter. Gross margin improved to about -0.9%, essentially breakeven, from -30.7% a year ago and -13% last quarter.",
+    "evidence": [
+      {
+        "chunk_id": "PLUG:Q2 2026:2:0",
+        "quote": "Revenue was $178 million in the second quarter. Up approximately 9% sequentially from the first quarter."
+      },
+      {
+        "chunk_id": "PLUG:Q2 2026:2:1",
+        "quote": "It was about -0.9%. Compared to a -30.7% a year ago and a -13% just last quarter."
+      }
+    ]
+  },
+  {
+    "id": 81,
+    "ticker": "PLUG",
+    "quarter": "Q2 2026",
+    "type": "guidance",
+    "answerable": true,
+    "question": "Did Plug Power change its full-year guidance?",
+    "reference": "Yes. Plug raised its full-year revenue growth guidance to 15% to 16%, from 13% to 15% on its last call, and said it remains on track for positive EBITDA in the fourth quarter.",
+    "evidence": [
+      {
+        "chunk_id": "PLUG:Q2 2026:2:2",
+        "quote": "On our last call, we guided full year revenue growth of 13% to 15%."
+      },
+      {
+        "chunk_id": "PLUG:Q2 2026:2:3",
+        "quote": "we are raising that guidance today to 15% to 16% for the full year"
+      }
+    ]
+  },
+  {
+    "id": 82,
+    "ticker": "PLUG",
+    "quarter": "Q2 2026",
+    "type": "hedge",
+    "answerable": true,
+    "question": "Was Plug Power's drop in operating expenses all from cost cuts?",
+    "reference": "No. GAAP operating expenses of $62 million included $39.7 million of recoveries of previously impaired assets, mainly a $37 million gain from settling a customer contract dispute. Excluding such items, Plug says it is heading toward a run rate of about $75 million a quarter.",
+    "evidence": [
+      {
+        "chunk_id": "PLUG:Q2 2026:5:3",
+        "quote": "This includes $39.7 million of recoveries of previously impaired assets."
+      },
+      {
+        "chunk_id": "PLUG:Q2 2026:5:4",
+        "quote": "we believe we remain on the path towards the roughly $75 million a quarter run rate"
+      }
+    ]
+  },
+  {
+    "id": 83,
+    "ticker": "PLUG",
+    "quarter": "Q2 2026",
+    "type": "fact",
+    "answerable": true,
+    "question": "How much cash does Plug Power have?",
+    "reference": "Plug ended the quarter with $162 million of unrestricted cash and $510 million of restricted cash, over $670 million in total. Net cash use for the quarter was about $61 million, down 58% from Q1.",
+    "evidence": [
+      {
+        "chunk_id": "PLUG:Q2 2026:5:6",
+        "quote": "Ended the quarter with $162 million of unrestricted cash and $510 million of restricted cash which means we have over $670 million in total cash."
+      }
+    ]
+  },
+  {
+    "id": 84,
+    "ticker": "PLUG",
+    "quarter": "Q2 2026",
+    "type": "qa",
+    "answerable": true,
+    "question": "Is Plug Power going into the data center market?",
+    "reference": "Not for now. Asked by Craig Irwin, Jose Luis Crespo said Plug is looking at data centers, for example fuel cells to ease grid strain, but has made no decision and is 100% focused on material handling, electrolyzers and hydrogen.",
+    "evidence": [
+      {
+        "chunk_id": "PLUG:Q2 2026:49:0",
+        "quote": "we are focused, 100% focused on 3 lines of business"
+      },
+      {
+        "chunk_id": "PLUG:Q2 2026:49:2",
+        "quote": "it is something that you know, we have not made any decisions."
+      }
+    ]
+  },
+  {
+    "id": 85,
+    "ticker": "PLUG",
+    "quarter": "Q2 2026",
+    "type": "qa",
+    "answerable": true,
+    "question": "When does Plug Power expect to be profitable?",
+    "reference": "Jose Luis Crespo said Plug hasn't guided beyond 2026, but has said it expects positive operating income in the fourth quarter of 2027 and overall profitability in 2028, on top of positive EBITDA in Q4 2026.",
+    "evidence": [
+      {
+        "chunk_id": "PLUG:Q2 2026:51:0",
+        "quote": "we said that 2027 was going to be operating income positive in the fourth quarter"
+      },
+      {
+        "chunk_id": "PLUG:Q2 2026:51:0",
+        "quote": "in 2028, profitable"
+      }
+    ]
+  },
+  {
+    "id": 86,
+    "ticker": "AAPL",
+    "quarter": "Q3 2026",
+    "type": "oos",
+    "answerable": false,
+    "question": "What did Apple say about its electric car project?",
+    "reference": "The call did not discuss an electric car.",
+    "evidence": []
+  },
+  {
+    "id": 87,
+    "ticker": "NVDA",
+    "quarter": "Q2 2027",
+    "type": "oos",
+    "answerable": false,
+    "question": "How did NVIDIA's gaming GPU sales do this quarter?",
+    "reference": "The call did not discuss gaming.",
+    "evidence": []
+  },
+  {
+    "id": 88,
+    "ticker": "INTC",
+    "quarter": "Q1 2026",
+    "type": "oos",
+    "answerable": false,
+    "question": "Did Intel announce any layoffs this quarter?",
+    "reference": "The call did not discuss layoffs.",
+    "evidence": []
+  },
+  {
+    "id": 89,
+    "ticker": "F",
+    "quarter": "Q1 2026",
+    "type": "oos",
+    "answerable": false,
+    "question": "What did Ford say about its self-driving robotaxi plans?",
+    "reference": "The call did not discuss self-driving cars or robotaxis.",
+    "evidence": []
+  },
+  {
+    "id": 90,
+    "ticker": "PLTR",
+    "quarter": "Q2 2026",
+    "type": "oos",
+    "answerable": false,
+    "question": "Did Palantir announce any acquisitions this quarter?",
+    "reference": "The call did not discuss acquisitions.",
+    "evidence": []
+  },
+  {
+    "id": 91,
+    "ticker": "SNAP",
+    "quarter": "Q2 2026",
+    "type": "oos",
+    "answerable": false,
+    "question": "What did Snap say about competition from TikTok?",
+    "reference": "The call did not discuss TikTok.",
+    "evidence": []
+  },
+  {
+    "id": 92,
+    "ticker": "SNAP",
+    "quarter": "Q2 2026",
+    "type": "oos",
+    "answerable": false,
+    "question": "Does Snap pay a dividend?",
+    "reference": "The call did not discuss dividends.",
+    "evidence": []
+  },
+  {
+    "id": 93,
+    "ticker": "SNAP",
+    "quarter": "Q2 2026",
+    "type": "oos",
+    "answerable": false,
+    "question": "What did Snap say about its business in China?",
+    "reference": "The call did not discuss China.",
+    "evidence": []
+  },
+  {
+    "id": 94,
+    "ticker": "AMZN",
+    "quarter": "Q2 2026",
+    "type": "oos",
+    "answerable": false,
+    "question": "What did Amazon say about layoffs?",
+    "reference": "The call did not discuss layoffs.",
+    "evidence": []
+  },
+  {
+    "id": 95,
+    "ticker": "AMZN",
+    "quarter": "Q2 2026",
+    "type": "oos",
+    "answerable": false,
+    "question": "Does Amazon plan to pay a dividend?",
+    "reference": "The call did not discuss dividends.",
+    "evidence": []
+  },
+  {
+    "id": 96,
+    "ticker": "AMZN",
+    "quarter": "Q2 2026",
+    "type": "oos",
+    "answerable": false,
+    "question": "How is Amazon's drone delivery program going?",
+    "reference": "The call did not discuss drone delivery.",
+    "evidence": []
+  },
+  {
+    "id": 97,
+    "ticker": "PLUG",
+    "quarter": "Q2 2026",
+    "type": "oos",
+    "answerable": false,
+    "question": "What did Plug Power say about hydrogen cars?",
+    "reference": "The call did not discuss hydrogen cars.",
+    "evidence": []
+  },
+  {
+    "id": 98,
+    "ticker": "PLUG",
+    "quarter": "Q2 2026",
+    "type": "oos",
+    "answerable": false,
+    "question": "Does Plug Power pay a dividend?",
+    "reference": "The call did not discuss dividends.",
+    "evidence": []
+  },
+  {
+    "id": 99,
+    "ticker": "PLUG",
+    "quarter": "Q2 2026",
+    "type": "oos",
+    "answerable": false,
+    "question": "Is Plug Power planning a reverse stock split?",
+    "reference": "The call did not discuss a reverse stock split.",
+    "evidence": []
   }
 ]

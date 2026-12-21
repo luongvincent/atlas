@@ -76,7 +76,7 @@ Reader's question: {question}
 
 @groq_retry
 def _invoke(prompt: str) -> _LLMAnswer:
-    return invoke_structured(_LLMAnswer, prompt)
+    return invoke_structured(_LLMAnswer, prompt, "ask")
 
 
 def _search(query: str, filter: dict, limit: int) -> list[Document]:
